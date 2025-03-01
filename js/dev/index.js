@@ -1,3 +1,8 @@
+/* ================================================================
+   PROJECT: GAMELAND - Animated Gaming Website
+   AUTHOR: prvn
+   DATE: March 2025
+   ================================================================ */
 (function polyfill() {
   const relList = document.createElement("link").relList;
   if (relList && relList.supports && relList.supports("modulepreload")) {
