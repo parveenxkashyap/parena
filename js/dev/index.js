@@ -7066,7 +7066,10 @@ tlClip.to(".mask-clip-path", {
   borderRadius: 0,
   ease: "none"
 });
-document.fonts.ready.then(() => {
+/* ================================================================
+   APPLICATION CODE - PRVN ARENA Gaming Website
+   AUTHOR: prvn
+   ================================================================ */
   document.querySelectorAll(".anim-title").forEach((el) => {
     ScrollTrigger.create({
       trigger: el,
