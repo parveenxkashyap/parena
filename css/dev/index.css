@@ -1,7 +1,6 @@
 /* ================================================================
-   PROJECT: GAMELAND - Animated Gaming Website
-   AUTHOR: prvn
-   DATE: March 2025
+   RESPONSIVE DESIGN - Breakpoints and accessibility
+   AUTHOR: prvn | DATE: March 2025
    ================================================================ */@font-face {font-family: zentry;font-display: swap;src: url("../assets/fonts/zentry-regular.woff2") format("woff2");font-weight: 400;font-style: normal;}
 @font-face {font-family: robert;font-display: swap;src: url("../assets/fonts/robert-regular.woff2") format("woff2");font-weight: 400;font-style: normal;}
 @font-face {font-family: robert;font-display: swap;src: url("../assets/fonts/robert-medium.woff2") format("woff2");font-weight: 500;font-style: normal;}
