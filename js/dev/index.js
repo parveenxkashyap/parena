@@ -7067,7 +7067,9 @@ tlClip.to(".mask-clip-path", {
   ease: "none"
 });
 /* ================================================================
-   INTERACTIVE EFFECTS - Tilt, parallax, and audio toggle
+   APPLICATION CODE - PRVN ARENA Gaming Website
+   AUTHOR: prvn
+   DATE: April 2026
    ================================================================ */
   document.querySelectorAll(".anim-title").forEach((el) => {
     ScrollTrigger.create({

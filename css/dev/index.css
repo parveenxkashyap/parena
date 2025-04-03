@@ -1,7 +1,8 @@
 /* ================================================================
-   RESPONSIVE DESIGN - Breakpoints and accessibility
-   AUTHOR: prvn | DATE: March 2025
-   ================================================================ */@font-face {font-family: zentry;font-display: swap;src: url("../assets/fonts/zentry-regular.woff2") format("woff2");font-weight: 400;font-style: normal;}
+   PROJECT: PRVN ARENA - Gaming Website
+   AUTHOR: prvn
+   DATE: April 2026
+   ================================================================ */@font-face {font-family: P-ARENA;font-display: swap;src: url("../assets/fonts/P-ARENA-regular.woff2") format("woff2");font-weight: 400;font-style: normal;}
 @font-face {font-family: robert;font-display: swap;src: url("../assets/fonts/robert-regular.woff2") format("woff2");font-weight: 400;font-style: normal;}
 @font-face {font-family: robert;font-display: swap;src: url("../assets/fonts/robert-medium.woff2") format("woff2");font-weight: 500;font-style: normal;}
 @font-face {font-family: general;font-display: swap;src: url("../assets/fonts/general.woff2") format("woff2");font-weight: 400;font-style: normal;}
@@ -203,7 +204,7 @@ body {
 }
 .preloader__brand {
   margin: 0 0 1.125rem;
-  font-family: zentry, system-ui;
+  font-family: P-ARENA, system-ui;
   letter-spacing: 0.06em;
   opacity: 0.95;
 }
@@ -569,7 +570,7 @@ body {
   padding-bottom: 1.875rem;
 }
 .hero__label {
-  font-family: zentry;
+  font-family: P-ARENA;
   font-weight: 900;
   text-transform: uppercase;
   line-height: 0.85;
@@ -622,7 +623,7 @@ body {
   opacity: 0.8;
 }
 .about__title {
-  font-family: zentry;
+  font-family: P-ARENA;
   font-weight: 900;
   text-transform: uppercase;
   line-height: 100%;
@@ -738,7 +739,7 @@ body {
   transform: none;
 }
 .discover__item-title {
-  font-family: zentry;
+  font-family: P-ARENA;
   line-height: 110%;
 }
 .discover__item-title:not(:last-child) {
@@ -788,7 +789,7 @@ body {
   z-index: 3;
   margin: 0 auto -5% auto;
   text-align: center;
-  font-family: zentry;
+  font-family: P-ARENA;
   font-weight: 800;
   line-height: 1.05;
   mix-blend-mode: difference;
@@ -835,7 +836,7 @@ body {
   margin: 0 auto;
   max-width: 31.25rem;
   text-align: center;
-  font-family: zentry;
+  font-family: P-ARENA;
   font-weight: 900;
   text-transform: uppercase;
   line-height: 100%;
@@ -1545,7 +1546,7 @@ body {
   }
   .menu__audio-toggle::before {
     content: "Play Music";
-    font-family: zentry;
+    font-family: P-ARENA;
     font-size: 1.125rem;
     letter-spacing: 0.05em;
     color: #000;
